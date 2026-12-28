@@ -1,0 +1,14 @@
+STOK SAYA - Proyek Android WebView
+
+Proyek ini membungkus file HTML yang diberikan menjadi aplikasi Android WebView.
+
+Cara membuat APK:
+1. Buka folder proyek ini menggunakan Android Studio.
+2. Tunggu Gradle Sync selesai.
+3. Pilih Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. APK debug akan muncul di app/build/outputs/apk/debug/app-debug.apk.
+
+Catatan:
+- Data HTML disimpan secara lokal pada perangkat melalui penyimpanan browser WebView.
+- Proyek ini belum menambahkan sinkronisasi database online.
+- Untuk build diperlukan Android Studio, Android SDK, dan koneksi internet saat Gradle mengunduh dependensi.
